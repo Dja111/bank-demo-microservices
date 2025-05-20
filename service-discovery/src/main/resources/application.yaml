@@ -1,0 +1,14 @@
+server:
+  port: 8761
+
+management:
+  metrics:
+    enabled: true
+  prometheus:
+    metrics:
+      export:
+        enabled: true
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
